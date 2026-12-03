@@ -20,7 +20,7 @@ All three are in the root of this repository:
 
 - **Scientific paper**: [`scientific_paper.pdf`](scientific_paper.pdf)
 - **White book**: [`whitebook.pdf`](whitebook.pdf)
-- **Website**: [mmael-m.github.io/speech-emotion-parliaments](https://mmael-m.github.io/speech-emotion-parliaments/)
+- **Website**: [`mmael-m.github.io/speech-emotion-parliaments`](https://mmael-m.github.io/speech-emotion-parliaments/)
 
 ## Repository structure
 
