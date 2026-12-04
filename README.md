@@ -2,7 +2,7 @@
 
 Predicting the **valence** (negative → positive) and **arousal** (calm → highly activated) of 372,812 parliamentary speeches from four parliaments.
 
-We were given a dataset of 1.2 million speeches. Our team ranked **5th out of 80 teams** on the final leaderboard.
+We were given a dataset of 1.2 million speeches. Our team ranked **5th out of 65 teams** on the final leaderboard.
 
 ## The hackathon
 
